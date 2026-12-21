@@ -1,0 +1,5 @@
+# Rôle : Graph Data Scientist. Versions relevées en service sur le serveur le 2026-12-21. Le client graphdatascience 1.x reste inférieur à 2.
+graphdatascience==1.22
+neo4j==5.28.8
+pydantic==2.14.4
+pytest
